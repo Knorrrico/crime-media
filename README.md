@@ -47,7 +47,9 @@ flowchart LR
 Posts and comments come from the [Pushshift](https://arxiv.org/abs/2001.08435) archive, collected
 before Reddit closed its API in 2023. The scripts cover January 2018 to November 2022; the
 results above use 2022. Posts flaired *Kriminalität* form the corpus, posts flaired *Gesellschaft*
-the reference. The data are not included: they contain user content and account names, and
+the reference. The files `list*.txt` hold the Reddit IDs of the selected posts,
+which were used to fetch the matching comments. The data are not included: they contain user
+content and account names, and
 results are only reported in aggregate.
 
 ## Run it
