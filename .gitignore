@@ -1,0 +1,13 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Reddit data (user content, not distributed, see README)
+data/
+data_raw/
+
+# OS files
+.DS_Store
+Thumbs.db
